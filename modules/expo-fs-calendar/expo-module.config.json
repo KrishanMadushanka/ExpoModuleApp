@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoFsCalendarModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.fscalendar.ExpoFsCalendarModule"]
+  }
+}
